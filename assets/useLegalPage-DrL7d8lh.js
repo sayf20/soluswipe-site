@@ -1,0 +1,1 @@
+import{aj as i,r as a}from"./vendor-CtSX5VM2.js";import{au as o}from"./index-DUpiuO89.js";function n(r){const t=i();return a.useEffect(()=>{if(!o())return;const e=document.title;return document.title=`${r} · SoluSwipe`,()=>{document.title=e}},[r]),a.useCallback(()=>{var e;o()&&!(((e=window.history.state)==null?void 0:e.idx)>0)?t("/",{replace:!0}):t(-1)},[t])}export{n as u};

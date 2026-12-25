@@ -1,0 +1,1 @@
+import{r,j as i}from"./vendor-CtSX5VM2.js";function u({text:s,nonce:t=0}){const[n,e]=r.useState("");return r.useEffect(()=>{if(e(""),!s)return;const o=window.setTimeout(()=>e(s),60);return()=>window.clearTimeout(o)},[s,t]),i.jsx("p",{className:"sn-sr",role:"status",children:n})}export{u as A};

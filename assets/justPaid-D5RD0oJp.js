@@ -1,0 +1,1 @@
+const e="site_just_paid",r=9e5;function i(t,n=Date.now()){try{sessionStorage.setItem(e,JSON.stringify([t,n]))}catch{}}function o(t,n=Date.now()){if(!t)return null;try{const[s,a]=JSON.parse(sessionStorage.getItem(e)??"[]");return s===t&&typeof a=="number"&&Math.abs(n-a)<9e5?a:null}catch{return null}}const c=(t,n=Date.now())=>o(t,n)!==null;export{r as J,c as a,i as m,o as p};

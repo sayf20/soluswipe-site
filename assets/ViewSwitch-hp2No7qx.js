@@ -1,0 +1,1 @@
+import{k as t,j as a}from"./vendor-CtSX5VM2.js";import{S as i}from"./Seg-CVbauJBU.js";function l({value:s}){const{t:e}=t();return a.jsx(i,{className:"sn-sl-sg",label:e("site.events.view_label"),value:s,options:[{id:"agenda",label:e("site.events.tab_agenda"),to:"/events"},{id:"guides",label:e("site.events.tab_guides"),to:"/resources"}]})}export{l as V};
