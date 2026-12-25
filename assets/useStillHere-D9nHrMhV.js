@@ -1,0 +1,1 @@
+import{r}from"./vendor-CtSX5VM2.js";import{au as t}from"./index-CqplK0BL.js";function c(){const e=r.useRef(!0);return r.useEffect(()=>(e.current=!0,()=>{e.current=!1}),[]),r.useCallback(()=>e.current||!t(),[])}export{c as u};
