@@ -1,137 +1,139 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" class="site-app">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Politique de confidentialité — SoluSwipe</title>
   <meta name="description" content="Politique de confidentialité de l'application SoluSwipe et du site soluswipe.com : données collectées, finalités, sous-traitants, droits RGPD.">
   <link rel="canonical" href="https://soluswipe.com/confidentialite.html">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#f5f5f7">
+  <script src="pages.js"></script>
+  <link rel="stylesheet" href="pages.css">
   <link rel="icon" href="favicon.ico">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <meta name="robots" content="index,follow">
-  <link rel="stylesheet" href="style.css">
   <!-- Google AdSense : vérification du site (compte CareerSwipe, 25/10/2026). Balise seule : aucun script publicitaire
        chargé tant que la publicité web et la bannière de consentement ne sont pas activées (politique cookies §1). -->
   <meta name="google-adsense-account" content="ca-pub-2333295835067558">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container">
-      <a class="brand" href="/"><img src="logo-mark.png" alt="" aria-hidden="true">SoluSwipe</a>
-      <nav class="nav">
-        <a href="support.html">Support</a>
-        <a href="/#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
+  <div id="root" class="sn-ap sn-leg">
+    <a class="sn-saut" href="#contenu">Aller au contenu</a>
+    <header class="sn-co-h">
+      <a class="sn-co-m" href="/" aria-label="SoluSwipe, page d’accueil">
+        <img src="img/logo-mark-160.png" width="34" height="28" alt="" draggable="false">
+        <img src="img/logo-wordmark-400.png" width="103" height="20" alt="" draggable="false">
+      </a>
+      <span class="sn-co-sp"></span>
+      <a class="sn-btn is-nu" href="/">Retour au site</a>
+      <button type="button" class="sn-ib" id="theme" aria-label="Passer en mode sombre">
+        <svg class="sn-ic is-lune" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <svg class="sn-ic is-soleil" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+    </header>
 
-  <main class="container">
-    <div class="page">
+    <main id="contenu" class="sn-lg-f" tabindex="-1">
       <h1>Politique de confidentialité</h1>
-      <p class="updated">Dernière mise à jour : 28 novembre 2026 · Responsable du traitement : CareerSwipe SARL — <a href="mailto:contact@soluswipe.com">contact@soluswipe.com</a></p>
+      <p class="sn-lg-d">Dernière mise à jour : 28 novembre 2026 · Responsable du traitement : CareerSwipe SARL — <a class="sn-lien" href="mailto:contact@soluswipe.com">contact@soluswipe.com</a></p>
 
       <p>
         SoluSwipe aide les étudiants et jeunes diplômés à trouver une alternance, un apprentissage ou un
         stage. Nous ne collectons que les données utiles à ce service, nous ne vendons jamais vos données,
-        et vous pouvez supprimer votre compte et vos données à tout moment, directement dans l'application.
+        et vous pouvez supprimer votre compte et vos données à tout moment, directement dans l’application.
       </p>
 
       <h2>1. Données que nous collectons</h2>
       <ul>
-        <li><strong>Compte</strong> : adresse e-mail, nom, mot de passe (stocké chiffré par notre prestataire d'authentification).</li>
-        <li><strong>Profil candidat</strong> : CV importé et son contenu extrait (compétences, expériences, formations, langues), certificats et diplômes que vous importez (PDF ou photos, conservés dans un espace de stockage privé), préférences de recherche (domaines, ville, type de contrat, salaire souhaité).</li>
-        <li><strong>Activité dans l'app</strong> : offres vues, enregistrées ou écartées, candidatures envoyées, notes privées sur vos candidatures et entretiens, rappels d'événements — pour ne pas vous remontrer les mêmes offres et suivre vos candidatures.</li>
-        <li><strong>Agent de nuit (abonnement Pro, activé par vous)</strong> : les métiers, types de contrat, villes et régions que vous lui indiquez, et un indicateur de présence (application ouverte ou en arrière-plan) pour ne chercher que lorsque vous n'utilisez pas l'app ; ses trouvailles (5 par jour au plus) sont ajoutées à vos favoris, jamais envoyées à un employeur.</li>
-        <li><strong>Traduction des offres (optionnelle)</strong> : réalisée sur votre appareil (Apple Translation sur iPhone, Google ML Kit sur Android) ; le modèle de langue est téléchargé une fois depuis Apple ou Google, aucune offre ni donnée de votre profil n'est transmise pour la traduction.</li>
-        <li><strong>Abonnement</strong> : statut de l'abonnement (gratuit, Premium, Pro). Les paiements sont traités par Apple, Google ou Stripe — nous ne voyons jamais votre numéro de carte.</li>
-        <li><strong>Données techniques</strong> : identifiants techniques nécessaires au fonctionnement et, avec votre consentement, données liées à la publicité (voir §3).</li>
-        <li><strong>Notifications push (optionnelles)</strong> : si vous les activez, un jeton d'appareil (Apple/Google) est enregistré pour vous envoyer les rappels de salons et d'entretiens, les nouvelles offres, les trouvailles de l'Agent de nuit et le renouvellement de vos quotas ; chaque type se désactive dans l'app ; le jeton est supprimé quand vous désactivez les notifications ou vous déconnectez.</li>
-        <li><strong>Numéro de téléphone (facultatif)</strong> : uniquement si vous le renseignez dans votre profil, pour figurer sur vos candidatures.</li>
-        <li><strong>Accès au calendrier (optionnel)</strong> : uniquement pour ajouter, à votre demande, un salon à votre agenda ; nous ne lisons ni ne stockons vos événements.</li>
-        <li><strong>Connexion via Apple, Google ou Microsoft (optionnelle)</strong> : le fournisseur choisi nous transmet votre nom et votre adresse e-mail. Pour Apple, un jeton technique est conservé uniquement afin de révoquer l'autorisation « Se connecter avec Apple » ; il est supprimé avec le compte.</li>
+        <li><strong>Compte</strong> : adresse e-mail, nom, mot de passe (stocké chiffré par notre prestataire d’authentification).</li>
+        <li><strong>Profil candidat</strong> : CV importé et son contenu extrait (compétences, expériences, formations, langues), certificats et diplômes que vous importez (PDF ou photos, conservés dans un espace de stockage privé), préférences de recherche (domaines, ville, type de contrat, salaire souhaité).</li>
+        <li><strong>Activité dans l’app</strong> : offres vues, enregistrées ou écartées, candidatures envoyées, notes privées sur vos candidatures et entretiens, rappels d’événements — pour ne pas vous remontrer les mêmes offres et suivre vos candidatures.</li>
+        <li><strong>Agent de nuit (abonnement Pro, activé par vous)</strong> : les métiers, types de contrat, villes et régions que vous lui indiquez, et un indicateur de présence (application ouverte ou en arrière-plan) pour ne chercher que lorsque vous n’utilisez pas l’app ; ses trouvailles (5 par jour au plus) sont ajoutées à vos favoris, jamais envoyées à un employeur.</li>
+        <li><strong>Traduction des offres (optionnelle)</strong> : réalisée sur votre appareil (Apple Translation sur iPhone, Google ML Kit sur Android) ; le modèle de langue est téléchargé une fois depuis Apple ou Google, aucune offre ni donnée de votre profil n’est transmise pour la traduction.</li>
+        <li><strong>Abonnement</strong> : statut de l’abonnement (gratuit, Premium, Pro). Les paiements sont traités par Apple, Google ou Stripe — nous ne voyons jamais votre numéro de carte.</li>
+        <li><strong>Données techniques</strong> : identifiants techniques nécessaires au fonctionnement et, avec votre consentement, données liées à la publicité (voir §3).</li>
+        <li><strong>Notifications push (optionnelles)</strong> : si vous les activez, un jeton d’appareil (Apple/Google) est enregistré pour vous envoyer les rappels de salons et d’entretiens, les nouvelles offres, les trouvailles de l’Agent de nuit et le renouvellement de vos quotas ; chaque type se désactive dans l’app ; le jeton est supprimé quand vous désactivez les notifications ou vous déconnectez.</li>
+        <li><strong>Numéro de téléphone (facultatif)</strong> : uniquement si vous le renseignez dans votre profil, pour figurer sur vos candidatures.</li>
+        <li><strong>Accès au calendrier (optionnel)</strong> : uniquement pour ajouter, à votre demande, un salon à votre agenda ; nous ne lisons ni ne stockons vos événements.</li>
+        <li><strong>Connexion via Apple, Google ou Microsoft (optionnelle)</strong> : le fournisseur choisi nous transmet votre nom et votre adresse e-mail. Pour Apple, un jeton technique est conservé uniquement afin de révoquer l’autorisation « Se connecter avec Apple » ; il est supprimé avec le compte.</li>
       </ul>
 
       <h2>2. Pourquoi nous les utilisons (finalités et bases légales)</h2>
       <ul>
-        <li><strong>Fournir le service</strong> (exécution du contrat) : afficher des offres pertinentes, calculer votre score de compatibilité, suivre vos candidatures, gérer vos rappels d'événements, et — si vous activez l'Agent de nuit (Pro) — chercher des offres pour vous pendant que l'app est fermée, à partir de vos métiers, secteurs, ville et compétences, et des villes ou régions où vous lui demandez de chercher.</li>
-        <li><strong>Fonctions d'IA à votre demande</strong> (exécution du contrat) : lorsque vous demandez une lettre de motivation, un CV ou un conseil, les informations pertinentes de votre profil sont transmises à notre sous-traitant d'IA pour générer le document. Elles ne sont pas utilisées pour entraîner ses modèles.</li>
-        <li><strong>Publicité sur l'offre gratuite</strong> (consentement) : affichage d'annonces via Google AdMob, après recueil de votre choix via la fenêtre de consentement. Vous pouvez modifier ou retirer ce choix à tout moment dans l'application (Profil → « Publicités : gérer mon consentement »), dans les réglages publicitaires de votre appareil ou en nous écrivant. Le SDK publicitaire de Google (Google Mobile Ads) collecte alors, pour le compte de Google : avec votre consentement, votre identifiant publicitaire (IDFA sur iPhone, GAID sur Android) et vos interactions avec les annonces ; et, dès qu'une annonce est demandée, une localisation approximative déduite de votre adresse IP ainsi que des données de plantage, de performance et de diagnostic. CareerSwipe n'en conserve aucune ; Google les traite selon sa propre politique de confidentialité.</li>
-        <li><strong>Publicité sur le site web</strong> (consentement, à l'activation) : aucune annonce et aucun script publicitaire ne sont chargés aujourd'hui sur soluswipe.com. Lorsque la publicité y sera activée (offre gratuite uniquement, via Google AdSense), une bannière de consentement s'affichera avant tout chargement ; avec votre accord, Google et ses partenaires pourront utiliser des cookies publicitaires pour afficher des annonces fondées sur vos visites, choix retirable à tout moment (bannière, adssettings.google.com, www.aboutads.info/choices). Les abonnements Premium et Pro n'affichent aucune publicité, sur le web comme dans l'application.</li>
+        <li><strong>Fournir le service</strong> (exécution du contrat) : afficher des offres pertinentes, calculer votre score de compatibilité, suivre vos candidatures, gérer vos rappels d’événements, et — si vous activez l’Agent de nuit (Pro) — chercher des offres pour vous pendant que l’app est fermée, à partir de vos métiers, secteurs, ville et compétences, et des villes ou régions où vous lui demandez de chercher.</li>
+        <li><strong>Fonctions d’IA à votre demande</strong> (exécution du contrat) : lorsque vous demandez une lettre de motivation, un CV ou un conseil, les informations pertinentes de votre profil sont transmises à notre sous-traitant d’IA pour générer le document. Elles ne sont pas utilisées pour entraîner ses modèles.</li>
+        <li><strong>Publicité sur l’offre gratuite</strong> (consentement) : affichage d’annonces via Google AdMob, après recueil de votre choix via la fenêtre de consentement. Vous pouvez modifier ou retirer ce choix à tout moment dans l’application (Profil → « Publicités : gérer mon consentement »), dans les réglages publicitaires de votre appareil ou en nous écrivant. Le SDK publicitaire de Google (Google Mobile Ads) collecte alors, pour le compte de Google : avec votre consentement, votre identifiant publicitaire (IDFA sur iPhone, GAID sur Android) et vos interactions avec les annonces ; et, dès qu’une annonce est demandée, une localisation approximative déduite de votre adresse IP ainsi que des données de plantage, de performance et de diagnostic. CareerSwipe n’en conserve aucune ; Google les traite selon sa propre politique de confidentialité.</li>
+        <li><strong>Publicité sur le site web</strong> (consentement, à l’activation) : aucune annonce et aucun script publicitaire ne sont chargés aujourd’hui sur soluswipe.com. Lorsque la publicité y sera activée (offre gratuite uniquement, via Google AdSense), une bannière de consentement s’affichera avant tout chargement ; avec votre accord, Google et ses partenaires pourront utiliser des cookies publicitaires pour afficher des annonces fondées sur vos visites, choix retirable à tout moment (bannière, adssettings.google.com, www.aboutads.info/choices). Les abonnements Premium et Pro n’affichent aucune publicité, sur le web comme dans l’application.</li>
         <li><strong>Sécurité et prévention de la fraude</strong> (intérêt légitime).</li>
       </ul>
 
       <h2>3. Sous-traitants et destinataires</h2>
-      <table class="info-table">
-        <tr><th>Supabase, Inc.</th><td>Hébergement de la base de données et authentification (infrastructure dans l'Union européenne).</td></tr>
-        <tr><th>OpenAI</th><td>Génération des lettres, CV et réponses du coach IA, uniquement à votre demande. Recherche d'offres : le texte que vous tapez dans la recherche est transmis à OpenAI pour en calculer une empreinte de sens, sans votre identité ni aucune donnée de votre compte ; il est conservé sous forme anonyme (texte et empreinte) pour accélérer les recherches suivantes.</td></tr>
-        <tr><th>Google AdMob</th><td>Publicité dans l'offre gratuite, soumise à votre consentement ; le SDK Google Mobile Ads collecte pour le compte de Google l'identifiant publicitaire et les interactions avec les annonces (si consenti), une localisation approximative déduite de l'adresse IP et des données de plantage, de performance et de diagnostic.</td></tr>
-        <tr><th>Google AdSense</th><td>Publicité sur le site web (offre gratuite), uniquement après votre consentement via la bannière Google ; aucune annonce ni script chargés tant qu'elle n'est pas activée ; avec votre accord, cookies publicitaires de Google et de ses partenaires (retrait : bannière, adssettings.google.com, www.aboutads.info/choices).</td></tr>
-        <tr><th>Apple / Google / RevenueCat / Stripe</th><td>Gestion des abonnements et paiements.</td></tr>
-        <tr><th>Apple / Google / Microsoft (connexion)</th><td>Authentification « Se connecter avec… », si vous choisissez ce mode de connexion.</td></tr>
-        <tr><th>Resend (Resend Inc.)</th><td>Envoi des reçus de paiement et confirmations d'abonnement par e-mail (adresse e-mail, formule, montant, référence de paiement).</td></tr>
-        <tr><th>Cloudflare (Cloudflare, Inc.)</th><td>Hébergement et protection du site soluswipe.com : adresse IP et pages consultées, dans des journaux techniques que nous n'exploitons pas.</td></tr>
-        <tr><th>Apple Translation / Google ML Kit</th><td>Traduction des offres sur votre appareil : seul le modèle de langue est téléchargé, aucune donnée personnelle ne leur est transmise.</td></tr>
-        <tr><th>France Travail, La Bonne Alternance, Adzuna, Groupe BPCE (données ouvertes)</th><td>Sources des offres affichées (nous lisons leurs offres ; aucune donnée de votre profil ne leur est transmise sans votre action de candidature).</td></tr>
-      </table>
-      <p class="muted">Certains sous-traitants (OpenAI, Stripe, RevenueCat, Resend, Google, Apple, Microsoft, Cloudflare) sont établis aux États-Unis : ces transferts hors de l'Union européenne sont encadrés par le cadre de protection des données UE–États-Unis (<em>Data Privacy Framework</em>) pour les prestataires certifiés et, à défaut, par les clauses contractuelles types de la Commission européenne.</p>
+      <dl class="sn-lg-t">
+        <div><dt>Supabase, Inc.</dt><dd>Hébergement de la base de données et authentification (infrastructure dans l’Union européenne).</dd></div>
+        <div><dt>OpenAI</dt><dd>Génération des lettres, CV et réponses du coach IA, uniquement à votre demande. Recherche d’offres : le texte que vous tapez dans la recherche est transmis à OpenAI pour en calculer une empreinte de sens, sans votre identité ni aucune donnée de votre compte ; il est conservé sous forme anonyme (texte et empreinte) pour accélérer les recherches suivantes.</dd></div>
+        <div><dt>Google AdMob</dt><dd>Publicité dans l’offre gratuite, soumise à votre consentement ; le SDK Google Mobile Ads collecte pour le compte de Google l’identifiant publicitaire et les interactions avec les annonces (si consenti), une localisation approximative déduite de l’adresse IP et des données de plantage, de performance et de diagnostic.</dd></div>
+        <div><dt>Google AdSense</dt><dd>Publicité sur le site web (offre gratuite), uniquement après votre consentement via la bannière Google ; aucune annonce ni script chargés tant qu’elle n’est pas activée ; avec votre accord, cookies publicitaires de Google et de ses partenaires (retrait : bannière, adssettings.google.com, www.aboutads.info/choices).</dd></div>
+        <div><dt>Apple / Google / RevenueCat / Stripe</dt><dd>Gestion des abonnements et paiements.</dd></div>
+        <div><dt>Apple / Google / Microsoft (connexion)</dt><dd>Authentification « Se connecter avec… », si vous choisissez ce mode de connexion.</dd></div>
+        <div><dt>Resend (Resend Inc.)</dt><dd>Envoi des reçus de paiement et confirmations d’abonnement par e-mail (adresse e-mail, formule, montant, référence de paiement).</dd></div>
+        <div><dt>Cloudflare (Cloudflare, Inc.)</dt><dd>Hébergement et protection du site soluswipe.com : adresse IP et pages consultées, dans des journaux techniques que nous n’exploitons pas.</dd></div>
+        <div><dt>Apple Translation / Google ML Kit</dt><dd>Traduction des offres sur votre appareil : seul le modèle de langue est téléchargé, aucune donnée personnelle ne leur est transmise.</dd></div>
+        <div><dt>France Travail, La Bonne Alternance, Adzuna, Groupe BPCE (données ouvertes)</dt><dd>Sources des offres affichées (nous lisons leurs offres ; aucune donnée de votre profil ne leur est transmise sans votre action de candidature).</dd></div>
+      </dl>
+      <p class="is-note">Certains sous-traitants (OpenAI, Stripe, RevenueCat, Resend, Google, Apple, Microsoft, Cloudflare) sont établis aux États-Unis : ces transferts hors de l’Union européenne sont encadrés par le cadre de protection des données UE–États-Unis (<em>Data Privacy Framework</em>) pour les prestataires certifiés et, à défaut, par les clauses contractuelles types de la Commission européenne.</p>
 
       <h2>4. Durées de conservation</h2>
       <ul>
-        <li>Données de compte et de profil : tant que votre compte est actif.</li>
-        <li>Suppression du compte : effacement de vos données personnelles (profil, CV, candidatures, rappels) dans un délai maximal de 30 jours.</li>
-        <li>Après la suppression du compte : une empreinte (hachage) de votre adresse e-mail et les compteurs d'utilisation du jour (candidatures, offres enregistrées, actions IA) sont conservés 48 heures au plus, uniquement pour qu'un compte recréé le même jour avec la même adresse ne remette pas à zéro les limites de l'offre gratuite ; ni l'adresse ni aucune autre donnée ne sont conservées.</li>
-        <li>Offres d'emploi collectées : données professionnelles publiques, actualisées et purgées en continu.</li>
-        <li>Données de paiement : 10 ans (obligation comptable française) ; nous ne stockons jamais de numéro de carte.</li>
-        <li>Journaux techniques : 12 mois maximum.</li>
-        <li>Conversations avec l'assistant IA : conservées dans votre compte pour reprendre vos discussions ; supprimées automatiquement après 6 mois sans abonnement actif, et supprimables à tout moment depuis l'historique du chat.</li>
-        <li>Journaux d'utilisation de l'IA (date et type d'action uniquement, jamais le contenu) : 90 jours.</li>
-        <li>Jeton de notification push : supprimé quand vous désactivez les notifications ou vous déconnectez.</li>
-        <li>Jeton de connexion Apple (révocation) : conservé tant que le compte existe, supprimé avec lui.</li>
-        <li>Certificats et diplômes, notes privées, réglages et trouvailles de l'Agent de nuit : conservés dans votre compte tant qu'il existe, supprimés avec lui (les certificats et les notes se retirent aussi un par un dans l'app).</li>
-        <li>Cache local hors connexion (offres récemment consultées, candidatures, traductions) : sur votre appareil seulement, effacé à la déconnexion.</li>
+        <li>Données de compte et de profil : tant que votre compte est actif.</li>
+        <li>Suppression du compte : effacement de vos données personnelles (profil, CV, candidatures, rappels) dans un délai maximal de 30 jours.</li>
+        <li>Après la suppression du compte : une empreinte (hachage) de votre adresse e-mail et les compteurs d’utilisation du jour (candidatures, offres enregistrées, actions IA) sont conservés 48 heures au plus, uniquement pour qu’un compte recréé le même jour avec la même adresse ne remette pas à zéro les limites de l’offre gratuite ; ni l’adresse ni aucune autre donnée ne sont conservées.</li>
+        <li>Offres d’emploi collectées : données professionnelles publiques, actualisées et purgées en continu.</li>
+        <li>Données de paiement : 10 ans (obligation comptable française) ; nous ne stockons jamais de numéro de carte.</li>
+        <li>Journaux techniques : 12 mois maximum.</li>
+        <li>Conversations avec l’assistant IA : conservées dans votre compte pour reprendre vos discussions ; supprimées automatiquement après 6 mois sans abonnement actif, et supprimables à tout moment depuis l’historique du chat.</li>
+        <li>Journaux d’utilisation de l’IA (date et type d’action uniquement, jamais le contenu) : 90 jours.</li>
+        <li>Jeton de notification push : supprimé quand vous désactivez les notifications ou vous déconnectez.</li>
+        <li>Jeton de connexion Apple (révocation) : conservé tant que le compte existe, supprimé avec lui.</li>
+        <li>Certificats et diplômes, notes privées, réglages et trouvailles de l’Agent de nuit : conservés dans votre compte tant qu’il existe, supprimés avec lui (les certificats et les notes se retirent aussi un par un dans l’app).</li>
+        <li>Cache local hors connexion (offres récemment consultées, candidatures, traductions) : sur votre appareil seulement, effacé à la déconnexion.</li>
       </ul>
 
       <h2>5. Vos droits (RGPD)</h2>
       <p>
-        Vous disposez des droits d'accès, de rectification, d'effacement, de limitation, d'opposition et de
-        portabilité. Vous pouvez supprimer votre compte directement dans l'application
+        Vous disposez des droits d’accès, de rectification, d’effacement, de limitation, d’opposition et de
+        portabilité. Vous pouvez supprimer votre compte directement dans l’application
         (Profil → Supprimer mon compte) ou nous écrire à
-        <a href="mailto:contact@soluswipe.com">contact@soluswipe.com</a>. Vous pouvez aussi saisir la CNIL
-        (<a href="https://www.cnil.fr" rel="noopener">cnil.fr</a>).
+        <a class="sn-lien" href="mailto:contact@soluswipe.com">contact@soluswipe.com</a>. Vous pouvez aussi saisir la CNIL
+        (<a class="sn-lien" href="https://www.cnil.fr" rel="noopener">cnil.fr</a>).
       </p>
 
       <h2>6. Sécurité</h2>
       <p>
-        Les échanges sont chiffrés (HTTPS/TLS), l'accès aux données est cloisonné par des règles de sécurité
-        au niveau de la base (chaque utilisateur n'accède qu'à ses propres données), et les clés d'accès
-        sensibles ne sont jamais embarquées dans l'application.
+        Les échanges sont chiffrés (HTTPS/TLS), l’accès aux données est cloisonné par des règles de sécurité
+        au niveau de la base (chaque utilisateur n’accède qu’à ses propres données), et les clés d’accès
+        sensibles ne sont jamais embarquées dans l’application.
       </p>
 
       <h2>7. Enfants</h2>
-      <p>SoluSwipe s'adresse aux personnes de 15 ans et plus, en recherche de stage, d'alternance ou d'emploi.</p>
+      <p>SoluSwipe s’adresse aux personnes de 15 ans et plus, en recherche de stage, d’alternance ou d’emploi.</p>
 
       <h2>8. Modifications</h2>
       <p>
-        Nous pouvons mettre à jour cette politique ; la date en haut de page fait foi. En cas de changement
-        substantiel, vous en serez informé dans l'application.
+        Nous pouvons mettre à jour cette politique ; la date en haut de page fait foi. En cas de changement
+        substantiel, vous en serez informé dans l’application.
       </p>
-    </div>
-  </main>
+    </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="cols">
-        <nav aria-label="Liens légaux">
-          <a href="mentions-legales.html">Mentions légales</a>
-          <a href="confidentialite.html">Politique de confidentialité</a>
-          <a href="conditions.html">Conditions d'utilisation</a>
-          <a href="cookies.html">Politique cookies</a>
-          <a href="remboursement.html">Remboursements</a>
-          <a href="support.html">Support &amp; contact</a>
-        </nav>
-      </div>
-      <p class="legal">© 2026 CareerSwipe SARL — SoluSwipe. Tous droits réservés.</p>
-    </div>
-  </footer>
+    <footer class="sn-co-ft">
+      <nav aria-label="Informations légales">
+        <a href="conditions.html">Conditions d’utilisation</a>
+        <a href="confidentialite.html" aria-current="page">Confidentialité</a>
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="cookies.html">Cookies</a>
+        <a href="remboursement.html">Remboursements</a>
+        <a href="support.html">Aide et support</a>
+      </nav>
+      <span>© 2026 SoluSwipe</span>
+    </footer>
+  </div>
 </body>
 </html>

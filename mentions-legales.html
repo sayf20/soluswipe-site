@@ -1,107 +1,109 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" class="site-app">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mentions légales — SoluSwipe</title>
   <meta name="description" content="Mentions légales du site soluswipe.com et de l'application SoluSwipe, éditée par CareerSwipe SARL.">
   <link rel="canonical" href="https://soluswipe.com/mentions-legales.html">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#f5f5f7">
+  <script src="pages.js"></script>
+  <link rel="stylesheet" href="pages.css">
   <link rel="icon" href="favicon.ico">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <meta name="robots" content="index,follow">
-  <link rel="stylesheet" href="style.css">
   <!-- Google AdSense : vérification du site (compte CareerSwipe, 25/10/2026). Balise seule : aucun script publicitaire
        chargé tant que la publicité web et la bannière de consentement ne sont pas activées (politique cookies §1). -->
   <meta name="google-adsense-account" content="ca-pub-2333295835067558">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container">
-      <a class="brand" href="/"><img src="logo-mark.png" alt="" aria-hidden="true">SoluSwipe</a>
-      <nav class="nav">
-        <a href="support.html">Support</a>
-        <a href="/#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
+  <div id="root" class="sn-ap sn-leg">
+    <a class="sn-saut" href="#contenu">Aller au contenu</a>
+    <header class="sn-co-h">
+      <a class="sn-co-m" href="/" aria-label="SoluSwipe, page d’accueil">
+        <img src="img/logo-mark-160.png" width="34" height="28" alt="" draggable="false">
+        <img src="img/logo-wordmark-400.png" width="103" height="20" alt="" draggable="false">
+      </a>
+      <span class="sn-co-sp"></span>
+      <a class="sn-btn is-nu" href="/">Retour au site</a>
+      <button type="button" class="sn-ib" id="theme" aria-label="Passer en mode sombre">
+        <svg class="sn-ic is-lune" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <svg class="sn-ic is-soleil" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+    </header>
 
-  <main class="container">
-    <div class="page">
+    <main id="contenu" class="sn-lg-f" tabindex="-1">
       <h1>Mentions légales</h1>
-      <p class="updated">Dernière mise à jour : 1er novembre 2026</p>
+      <p class="sn-lg-d">Dernière mise à jour : 1er novembre 2026</p>
 
-      <h2>Éditeur du site et de l'application</h2>
-      <table class="info-table">
-        <tr><th>Dénomination sociale</th><td>CareerSwipe SARL</td></tr>
-        <tr><th>Forme juridique</th><td>Société à responsabilité limitée (SARL)</td></tr>
-        <tr><th>Capital social</th><td>1 000,00 €</td></tr>
-        <tr><th>Siège social</th><td>3 Allée de la Chocolaterie, 94200 Ivry-sur-Seine, France</td></tr>
-        <tr><th>Immatriculation</th><td>SIREN 109 133 496 — R.C.S. Créteil</td></tr>
-        <tr><th>N° TVA intracommunautaire</th><td>FR86109133496</td></tr>
-        <tr><th>Directeur de la publication</th><td>Hugo Lothsavan, gérant</td></tr>
-        <tr><th>Contact</th><td><a href="mailto:contact@soluswipe.com">contact@soluswipe.com</a> — +33 6 13 77 47 74</td></tr>
-      </table>
-      <p class="muted">SoluSwipe est le nom commercial de l'application mobile et du site édités par CareerSwipe SARL.</p>
+      <h2>Éditeur du site et de l’application</h2>
+      <dl class="sn-lg-t">
+        <div><dt>Dénomination sociale</dt><dd>CareerSwipe SARL</dd></div>
+        <div><dt>Forme juridique</dt><dd>Société à responsabilité limitée (SARL)</dd></div>
+        <div><dt>Capital social</dt><dd>1 000,00 €</dd></div>
+        <div><dt>Siège social</dt><dd>3 Allée de la Chocolaterie, 94200 Ivry-sur-Seine, France</dd></div>
+        <div><dt>Immatriculation</dt><dd>SIREN 109 133 496 — R.C.S. Créteil</dd></div>
+        <div><dt>N° TVA intracommunautaire</dt><dd>FR86109133496</dd></div>
+        <div><dt>Directeur de la publication</dt><dd>Hugo Lothsavan, gérant</dd></div>
+        <div><dt>Contact</dt><dd><a class="sn-lien" href="mailto:contact@soluswipe.com">contact@soluswipe.com</a> — +33 6 13 77 47 74</dd></div>
+      </dl>
+      <p class="is-note">SoluSwipe est le nom commercial de l’application mobile et du site édités par CareerSwipe SARL.</p>
 
       <h2>Hébergement</h2>
       <p>
         Le présent site (soluswipe.com) est hébergé par <strong>Cloudflare, Inc.</strong>,
-        101 Townsend Street, San Francisco, CA 94107, États-Unis — +1 888 993 5273 —
-        <a href="https://www.cloudflare.com" rel="noopener">cloudflare.com</a>.
+        101 Townsend Street, San Francisco, CA 94107, États-Unis — +1 888 993 5273 —
+        <a class="sn-lien" href="https://www.cloudflare.com" rel="noopener">cloudflare.com</a>.
       </p>
       <p>
-        Les données de l'application SoluSwipe sont hébergées par <strong>Supabase, Inc.</strong>
-        (infrastructure cloud située dans l'Union européenne) — <a href="https://supabase.com" rel="noopener">supabase.com</a>.
+        Les données de l’application SoluSwipe sont hébergées par <strong>Supabase, Inc.</strong>
+        (infrastructure cloud située dans l’Union européenne) — <a class="sn-lien" href="https://supabase.com" rel="noopener">supabase.com</a>.
       </p>
 
       <h2>Propriété intellectuelle</h2>
       <p>
-        L'ensemble des éléments du site et de l'application SoluSwipe (marques, logos, textes, interfaces,
+        L’ensemble des éléments du site et de l’application SoluSwipe (marques, logos, textes, interfaces,
         logiciels) est protégé par le droit de la propriété intellectuelle et demeure la propriété exclusive
         de CareerSwipe SARL ou de ses partenaires. Toute reproduction non autorisée est interdite.
       </p>
-      <p class="muted">
-        Les offres d'emploi, d'alternance et de stage affichées dans l'application proviennent de sources
+      <p class="is-note">
+        Les offres d’emploi, d’alternance et de stage affichées dans l’application proviennent de sources
         publiques et partenaires (notamment France Travail, La Bonne Alternance, Adzuna, ainsi que les offres publiques du
         Groupe BPCE en données ouvertes, Licence Ouverte 2.0) et restent la
         propriété de leurs émetteurs respectifs.
-        Les intitulés de métiers et leur classement s'appuient sur le Répertoire opérationnel des métiers et des emplois.
-        Source : France Travail — ROME 4.0, version 62 du 19 octobre 2026, licence ouverte.
+        Les intitulés de métiers et leur classement s’appuient sur le Répertoire opérationnel des métiers et des emplois.
+        Source : France Travail — ROME 4.0, version 62 du 19 octobre 2026, licence ouverte.
       </p>
 
       <h2>Données personnelles</h2>
       <p>
         Le traitement des données personnelles est décrit dans notre
-        <a href="confidentialite.html">politique de confidentialité</a>. Pour exercer vos droits (accès,
-        rectification, suppression…), écrivez à <a href="mailto:contact@soluswipe.com">contact@soluswipe.com</a>.
+        <a class="sn-lien" href="confidentialite.html">politique de confidentialité</a>. Pour exercer vos droits (accès,
+        rectification, suppression…), écrivez à <a class="sn-lien" href="mailto:contact@soluswipe.com">contact@soluswipe.com</a>.
       </p>
 
       <h2>Médiation et litiges</h2>
       <p>
         Conformément aux articles L.611-1 et suivants du Code de la consommation, après une réclamation
-        écrite adressée à <a href="mailto:contact@soluswipe.com">contact@soluswipe.com</a> restée
-        infructueuse, le consommateur peut recourir gratuitement, dans un délai d'un an à compter de sa
-        réclamation, à notre médiateur de la consommation :<br>
+        écrite adressée à <a class="sn-lien" href="mailto:contact@soluswipe.com">contact@soluswipe.com</a> restée
+        infructueuse, le consommateur peut recourir gratuitement, dans un délai d’un an à compter de sa
+        réclamation, à notre médiateur de la consommation :<br>
         <strong>CM2C — Centre de la Médiation de la Consommation de Conciliateurs de Justice</strong><br>
-        49 rue de Ponthieu, 75008 Paris — <a href="https://www.cm2c.net" rel="noopener">www.cm2c.net</a>.
+        49 rue de Ponthieu, 75008 Paris — <a class="sn-lien" href="https://www.cm2c.net" rel="noopener">www.cm2c.net</a>.
       </p>
-    </div>
-  </main>
+    </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="cols">
-        <nav aria-label="Liens légaux">
-          <a href="mentions-legales.html">Mentions légales</a>
-          <a href="confidentialite.html">Politique de confidentialité</a>
-          <a href="conditions.html">Conditions d'utilisation</a>
-          <a href="cookies.html">Politique cookies</a>
-          <a href="remboursement.html">Remboursements</a>
-          <a href="support.html">Support &amp; contact</a>
-        </nav>
-      </div>
-      <p class="legal">© 2026 CareerSwipe SARL — SoluSwipe. Tous droits réservés.</p>
-    </div>
-  </footer>
+    <footer class="sn-co-ft">
+      <nav aria-label="Informations légales">
+        <a href="conditions.html">Conditions d’utilisation</a>
+        <a href="confidentialite.html">Confidentialité</a>
+        <a href="mentions-legales.html" aria-current="page">Mentions légales</a>
+        <a href="cookies.html">Cookies</a>
+        <a href="remboursement.html">Remboursements</a>
+        <a href="support.html">Aide et support</a>
+      </nav>
+      <span>© 2026 SoluSwipe</span>
+    </footer>
+  </div>
 </body>
 </html>

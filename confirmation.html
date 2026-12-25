@@ -1,78 +1,80 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" class="site-app">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Confirmation de votre adresse — SoluSwipe</title>
+  <title>Confirmation de votre adresse · SoluSwipe</title>
   <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#f5f5f7">
+  <script src="pages.js"></script>
+  <link rel="stylesheet" href="pages.css">
   <link rel="icon" href="favicon.ico">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css">
   <!-- Google AdSense : vérification du site (compte CareerSwipe, 25/10/2026). Balise seule : aucun script publicitaire
        chargé tant que la publicité web et la bannière de consentement ne sont pas activées (politique cookies §1). -->
   <meta name="google-adsense-account" content="ca-pub-2333295835067558">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container">
-      <a class="brand" href="/"><img src="logo-mark.png" alt="" aria-hidden="true">SoluSwipe</a>
-      <nav class="nav">
-        <a href="support.html">Support</a>
+  <div id="root" class="sn-ap sn-leg">
+    <a class="sn-saut" href="#contenu">Aller au contenu</a>
+    <header class="sn-co-h">
+      <a class="sn-co-m" href="/" aria-label="SoluSwipe, page d’accueil">
+        <img src="img/logo-mark-160.png" width="34" height="28" alt="" draggable="false">
+        <img src="img/logo-wordmark-400.png" width="103" height="20" alt="" draggable="false">
+      </a>
+      <span class="sn-co-sp"></span>
+      <a class="sn-btn is-nu" href="/">Retour au site</a>
+      <button type="button" class="sn-ib" id="theme" aria-label="Passer en mode sombre">
+        <svg class="sn-ic is-lune" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <svg class="sn-ic is-soleil" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+    </header>
+
+    <main id="contenu" class="sn-co-g" tabindex="-1">
+      <section class="sn-co-s">
+        <div class="sn-co-in" id="state-success">
+          <h1 class="sn-co-t">Adresse confirmée</h1>
+          <p class="sn-co-st">Votre compte SoluSwipe est activé. Retournez dans l’application, ou connectez-vous sur le site avec votre e-mail et votre mot de passe.</p>
+          <a class="sn-bp sn-co-b is-1" href="/login">Se connecter sur le site</a>
+          <p class="sn-co-n">Vous pouvez fermer cette page.</p>
+        </div>
+
+        <div class="sn-co-in" id="state-error" hidden>
+          <h1 class="sn-co-t">Ce lien n’est plus valide</h1>
+          <p class="sn-co-st">Il a expiré ou a déjà été utilisé.<br>Connectez-vous, ici ou dans l’application : si votre adresse n’est pas encore confirmée, le bouton « Renvoyer l’e-mail » apparaît.</p>
+          <a class="sn-bp sn-co-b is-1" href="/login">Se connecter sur le site</a>
+          <p class="sn-co-n">Besoin d’aide ? <a class="sn-lien" href="support.html">Écrivez-nous</a>.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="sn-co-ft">
+      <nav aria-label="Informations légales">
+        <a href="conditions.html">Conditions d’utilisation</a>
+        <a href="confidentialite.html">Confidentialité</a>
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="cookies.html">Cookies</a>
+        <a href="remboursement.html">Remboursements</a>
+        <a href="support.html">Aide et support</a>
       </nav>
-    </div>
-  </header>
-
-  <main>
-    <section>
-      <div class="container" style="max-width:560px;text-align:center;padding-top:24px;">
-
-        <div id="state-success" class="card" style="padding:40px 28px;">
-          <div class="icon" style="margin:0 auto 18px;background:linear-gradient(135deg,#10B981,#0e9f6e);">✓</div>
-          <h2 class="section-title" style="margin-bottom:10px;">Adresse confirmée !</h2>
-          <p style="color:var(--text-soft);margin-bottom:22px;">
-            Votre compte SoluSwipe est activé. Retournez dans l'application
-            ou connectez-vous sur le site avec votre email et votre mot de passe.
-          </p>
-          <p style="margin-bottom:22px;"><a class="btn" href="/login">Se connecter sur le site</a></p>
-          <p class="note" style="color:var(--text-soft);font-size:.85rem;">
-            Vous pouvez fermer cette page.
-          </p>
-        </div>
-
-        <div id="state-error" class="card" style="padding:40px 28px;display:none;">
-          <div class="icon" style="margin:0 auto 18px;background:linear-gradient(135deg,#e6a23c,#d97706);">!</div>
-          <h2 class="section-title" style="margin-bottom:10px;">Ce lien n'est plus valide</h2>
-          <p style="color:var(--text-soft);margin-bottom:14px;">
-            Le lien de confirmation a expiré ou a déjà été utilisé.
-          </p>
-          <p style="color:var(--text-soft);margin-bottom:22px;">
-            Pas d'inquiétude : ouvrez l'application SoluSwipe et appuyez sur
-            <strong>« Renvoyer l'email »</strong> sur l'écran d'inscription —
-            un nouveau lien arrivera aussitôt. Si vous avez déjà confirmé votre
-            adresse, connectez-vous simplement.
-          </p>
-          <p style="margin-bottom:22px;"><a class="btn" href="/login">Se connecter sur le site</a></p>
-          <p class="note" style="font-size:.85rem;">
-            Besoin d'aide ? <a href="support.html">Contactez le support</a>.
-          </p>
-        </div>
-
-      </div>
-    </section>
-  </main>
+      <span>© 2026 SoluSwipe</span>
+    </footer>
+  </div>
 
   <script>
-    // Supabase renvoie les erreurs dans le fragment : #error=…&error_code=otp_expired…
-    (function () {
-      var h = (window.location.hash || '') + (window.location.search || '');
-      // Les jetons (access_token, refresh_token) arrivent dans le fragment : on les
-      // retire de la barre d'adresse et de l'historique dès la lecture (audit 28/09, m49).
-      try { history.replaceState(null, '', window.location.pathname); } catch (e) {}
-      if (/error/i.test(h)) {
-        document.getElementById('state-success').style.display = 'none';
-        document.getElementById('state-error').style.display = 'block';
-      }
-    })();
+  // Supabase renvoie les erreurs dans le fragment : #error=…&error_code=otp_expired…
+  (function () {
+    var h = (window.location.hash || '') + (window.location.search || '');
+    // Les jetons (access_token, refresh_token) arrivent dans le fragment : on les
+    // retire de la barre d'adresse et de l'historique dès la lecture (audit 28/09, m49).
+    // L'erreur, elle, reste : rechargée ou rouverte par Safari, la page dirait sinon « Adresse confirmée ».
+    try { history.replaceState(null, '', window.location.pathname + (/error/i.test(h) ? '#error' : '')); } catch (e) {}
+    if (/error/i.test(h)) {
+      document.getElementById('state-success').hidden = true;
+      document.getElementById('state-error').hidden = false;
+      document.title = 'Ce lien n’est plus valide · SoluSwipe';
+    }
+  })();
   </script>
 </body>
 </html>
