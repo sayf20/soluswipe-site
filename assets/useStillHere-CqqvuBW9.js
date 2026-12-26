@@ -1,0 +1,1 @@
+import{r}from"./vendor-Bwp5z_Wz.js";import{au as t}from"./index-8PFG6zcq.js";function c(){const e=r.useRef(!0);return r.useEffect(()=>(e.current=!0,()=>{e.current=!1}),[]),r.useCallback(()=>e.current||!t(),[])}export{c as u};

@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/web-DZVCAjL6.js","assets/vendor-Bwp5z_Wz.js"])))=>i.map(i=>d[i]);
+import{b as t,_ as n}from"./vendor-Bwp5z_Wz.js";var i;(function(o){o[o.Sunday=1]="Sunday",o[o.Monday=2]="Monday",o[o.Tuesday=3]="Tuesday",o[o.Wednesday=4]="Wednesday",o[o.Thursday=5]="Thursday",o[o.Friday=6]="Friday",o[o.Saturday=7]="Saturday"})(i||(i={}));const a=t("LocalNotifications",{web:()=>n(()=>import("./web-DZVCAjL6.js"),__vite__mapDeps([0,1])).then(o=>new o.LocalNotificationsWeb)});export{a as LocalNotifications,i as Weekday};
