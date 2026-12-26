@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr" class="site-app">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Extension de navigateur : mode d’emploi — SoluSwipe</title>
+  <meta name="description" content="Relier l’extension SoluSwipe à son compte, remplir un formulaire de candidature d’un clic, et que faire quand ça ne marche pas.">
+  <link rel="canonical" href="https://soluswipe.com/extension.html">
+  <!-- Hors des moteurs de recherche tant que l’extension n’est pas dans les boutiques -->
+  <meta name="robots" content="noindex,follow">
+  <meta name="theme-color" content="#f5f5f7">
+  <script src="pages.js"></script>
+  <link rel="stylesheet" href="pages.css">
+  <link rel="icon" href="favicon.ico">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+</head>
+<body>
+  <div id="root" class="sn-ap sn-leg">
+    <a class="sn-saut" href="#contenu">Aller au contenu</a>
+    <header class="sn-co-h">
+      <a class="sn-co-m" href="/" aria-label="SoluSwipe, page d’accueil">
+        <img src="img/logo-mark-160.png" width="34" height="28" alt="" draggable="false">
+        <img src="img/logo-wordmark-400.png" width="103" height="20" alt="" draggable="false">
+      </a>
+      <span class="sn-co-sp"></span>
+      <a class="sn-btn is-nu" href="/">Retour au site</a>
+      <button type="button" class="sn-ib" id="theme" aria-label="Passer en mode sombre">
+        <svg class="sn-ic is-lune" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <svg class="sn-ic is-soleil" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+    </header>
+
+    <main id="contenu" class="sn-lg-f" tabindex="-1">
+      <h1>Extension de navigateur : mode d’emploi</h1>
+      <p class="sn-lg-d">Sur ordinateur, avec Chrome, Edge ou Firefox. L’extension n’est pas encore dans leurs boutiques.</p>
+
+      <p>
+        Sur la page d’une offre, l’extension remplit le formulaire de candidature avec votre compte SoluSwipe et joint
+        votre CV. Vous relisez, vous envoyez.
+      </p>
+
+      <h2>La première fois</h2>
+      <p>À l’installation, une page s’ouvre avec quatre étapes. Chacune se coche seule quand elle est faite.</p>
+      <ul>
+        <li><strong>Reliez votre compte.</strong> Cliquez sur « Relier depuis soluswipe.com ». Le site s’ouvre et demande
+          de confirmer. Cela marche avec Google, Apple ou un mot de passe.</li>
+        <li><strong>Vérifiez votre fiche.</strong> C’est ce que l’extension écrira dans les formulaires.</li>
+        <li><strong>Épinglez l’icône.</strong> En haut du navigateur, cliquez sur la pièce de puzzle, puis sur l’épingle à
+          côté de SoluSwipe.</li>
+        <li><strong>Faites un essai.</strong> Un faux formulaire sert d’entraînement. Rien n’est envoyé.</li>
+      </ul>
+      <p style="margin-top:20px"><img src="img/extension-premiers-pas.jpg" width="670" height="645" loading="lazy" style="width:100%;height:auto;border-radius:16px" alt="La page de l’extension après l’installation, avec les quatre étapes."></p>
+
+      <h2>Postuler à une offre</h2>
+      <ul>
+        <li>Ouvrez la page de l’offre et cliquez sur l’icône SoluSwipe. Un panneau apparaît.</li>
+        <li>Cliquez sur « Remplir le formulaire ». Le panneau montre ce qu’il a écrit et ce qui reste à faire.
+          « Annuler le remplissage » remet tout comme avant.</li>
+        <li>Relisez, complétez, puis envoyez avec le bouton du site.</li>
+        <li>Cliquez sur « J’ai postulé » : la candidature rejoint Postulés, dans l’app et sur le site.</li>
+      </ul>
+      <p style="margin-top:20px"><img src="img/extension-panneau.jpg" width="398" height="800" loading="lazy" style="max-width:100%;height:auto;margin:0 auto;border-radius:16px" alt="Le panneau de l’extension : cinq champs remplis, une case à cocher soi-même, le CV à joindre."></p>
+
+      <h2>Depuis soluswipe.com</h2>
+      <p>
+        Cliquez sur « Postuler » sur une offre. Dans « Candidature en cours », un bouton « Remplir » apparaît quand
+        l’extension est installée. Il lui remet le CV et la lettre choisis sur le site.
+      </p>
+
+      <h2>La candidature automatique</h2>
+      <p>
+        Elle est coupée au départ et s’active dans l’extension. Elle remplit, attend quelques secondes pendant lesquelles
+        vous pouvez annuler, puis envoie. Elle vous rend la main s’il reste une question, une case d’accord ou un contrôle
+        anti-robot.
+      </p>
+
+      <h2>Ce que l’extension ne fait jamais</h2>
+      <ul>
+        <li>Lire ou écrire un mot de passe sur le site d’un recruteur.</li>
+        <li>Cocher une case d’accord ou d’abonnement.</li>
+        <li>Répondre sur la santé, l’origine, la nationalité, la religion, la famille ou le casier judiciaire.</li>
+        <li>Inventer une réponse, ou remplacer ce que vous avez déjà écrit.</li>
+        <li>Agir sur LinkedIn.</li>
+      </ul>
+
+      <h2>Quand ça ne marche pas</h2>
+
+      <h3>Le compte ne se relie pas</h3>
+      <p>
+        Vérifiez que vous êtes connecté sur soluswipe.com, dans le même navigateur, puis rechargez la page. Si la barre
+        « Relier l’extension » n’apparaît pas, cliquez à nouveau sur « Relier depuis soluswipe.com » dans l’extension.
+        Vous pouvez aussi utiliser votre e-mail et votre mot de passe.
+      </p>
+
+      <h3>Le panneau ne trouve pas de formulaire</h3>
+      <p>
+        Le formulaire est souvent derrière un bouton « Postuler ». Ouvrez-le, puis cliquez sur « Relire la page » dans le
+        panneau.
+      </p>
+
+      <h3>Un site est mal rempli</h3>
+      <p>
+        En bas du panneau, cliquez sur « Ça n’a pas marché ici ». Seuls partent le nom du site et les champs ratés, jamais
+        vos réponses.
+      </p>
+
+      <h3>Couper le lien ou tout effacer</h3>
+      <p>
+        Dans l’extension, « Compte » puis « Couper le lien » retire votre compte de cet ordinateur. « Vos données » puis
+        « Tout effacer » supprime tout ce que l’extension garde.
+      </p>
+
+      <div class="sn-lg-b">
+        <h2>Besoin d’autre chose ?</h2>
+        <p>Écrivez-nous. Dites quel navigateur et quel site d’offre vous utilisez.</p>
+        <a class="sn-bp" href="mailto:contact@soluswipe.com">Écrire au support</a>
+      </div>
+    </main>
+
+    <footer class="sn-co-ft">
+      <nav aria-label="Informations légales">
+        <a href="conditions.html">Conditions d’utilisation</a>
+        <a href="confidentialite.html">Confidentialité</a>
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="cookies.html">Cookies</a>
+        <a href="remboursement.html">Remboursements</a>
+        <a href="support.html">Aide et support</a>
+      </nav>
+      <span>© 2026 SoluSwipe</span>
+    </footer>
+  </div>
+</body>
+</html>
